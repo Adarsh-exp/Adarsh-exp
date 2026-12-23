@@ -4,7 +4,7 @@
 <h3 align="center">Computer Science Student | AI/ML | Software Engineering</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Models;Software+Engineering+%26+Backend+Development;Generative+AI+%7C+RAG+%7C+AI+Agents;LangChain+%7C+LangGraph;Learning%2C+Building+%26+Experimenting" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=39D353&center=true&vCenter=true&width=650&lines=Software+Engineering;Generative+AI;Machine+Learning" alt="Typing SVG" />
 </p>
 
 ---
@@ -103,11 +103,7 @@ My interests lie in **Artificial Intelligence, Machine Learning, Generative AI, 
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adarsh-exp/Adarsh-exp/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adarsh-exp/Adarsh-exp/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Adarsh-exp/Adarsh-exp/output/github-snake.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/Adarsh-exp/Adarsh-exp/output/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </p>
 
 ---
